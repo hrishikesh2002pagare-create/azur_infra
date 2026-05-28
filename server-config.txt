@@ -1,4 +1,4 @@
-Windows Vm: web-prod-01
+Windows Vm: ntms-web-prod-01
 size: StandaRD ds2_v3
 Region: East US
 owner: devops team
